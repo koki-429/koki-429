@@ -1,8 +1,8 @@
 ### Hi there 👋, I'm Finding
 
-- 🔭 I'm currently working on **koki-429.github.io**
-- 🌱 I'm currently learning **Vue3 & TypeScript**
-- 💬 Ask me about **Frontend**
+- 🔭 
+- 🌱
+- 💬 
 - 📫 How to reach me: **GitHub**
 
 ---
