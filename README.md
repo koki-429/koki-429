@@ -5,11 +5,7 @@
 - 💬 
 - 📫 How to reach me: **GitHub**
 
-<!-- GitHub 统计卡片 -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=你的用户名&show_icons=true&theme=radical)
-
-<!-- 最常用语言 -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=你的用户名&layout=compact)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&width=435&lines=Hi+there+%F0%9F%91%8B;I+am+a+Frontend+Developer;Welcome+to+my+GitHub)](https://git.io/typing-svg)
 
 ---
 
